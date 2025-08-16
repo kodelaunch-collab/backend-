@@ -1,0 +1,98 @@
+# ========================================
+# KodeLaunch Backend Environment Configuration
+# ========================================
+
+# Database Configuration
+# ========================================
+# SQLite database (for development and small production)
+DATABASE_URL=sqlite:///./kodelaunch.db
+
+# PostgreSQL database (for production - uncomment and configure)
+# DATABASE_URL=postgresql://username:password@localhost:5432/kodelaunch_db
+
+# JWT Security Configuration
+# ========================================
+# Generate a strong secret key: python -c "import secrets; print(secrets.token_urlsafe(32))"
+SECRET_KEY=your-super-secret-key-change-this-immediately-for-production-use
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+
+# Admin User Configuration
+# ========================================
+# Change these credentials for production!
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=your-secure-admin-password-change-this
+
+# CORS Configuration
+# ========================================
+# Add your domain names here (comma-separated)
+ALLOWED_ORIGINS=http://localhost:3000,http://localhost:5173,http://localhost:5174,http://localhost:5175,https://kodelaunch.com,https://www.kodelaunch.com
+
+# Server Configuration
+# ========================================
+# Host and port for the server
+HOST=0.0.0.0
+PORT=8000
+
+# Environment
+# ========================================
+# Set to 'production' for live deployment
+ENVIRONMENT=development
+
+# Logging Configuration
+# ========================================
+LOG_LEVEL=INFO
+LOG_FILE=logs/kodelaunch.log
+
+# Email Configuration (for future use)
+# ========================================
+# SMTP settings for email notifications
+# SMTP_HOST=smtp.gmail.com
+# SMTP_PORT=587
+# SMTP_USER=your-email@gmail.com
+# SMTP_PASSWORD=your-app-password
+# FROM_EMAIL=noreply@kodelaunch.com
+
+# Security Settings
+# ========================================
+# Rate limiting (requests per minute)
+RATE_LIMIT_PER_MINUTE=60
+
+# Maximum file upload size (in bytes)
+MAX_FILE_SIZE=10485760
+
+# Session timeout (in minutes)
+SESSION_TIMEOUT=30
+
+# Development Settings
+# ========================================
+# Enable debug mode (set to false in production)
+DEBUG=true
+
+# Auto-reload on code changes (development only)
+AUTO_RELOAD=true
+
+# Database backup settings
+# ========================================
+# Enable automatic database backups
+ENABLE_BACKUPS=true
+BACKUP_INTERVAL_HOURS=24
+BACKUP_RETENTION_DAYS=7
+
+# API Documentation
+# ========================================
+# Enable/disable API docs
+ENABLE_API_DOCS=true
+
+# ========================================
+# IMPORTANT SECURITY NOTES:
+# ========================================
+# 1. Change SECRET_KEY to a strong random string
+# 2. Change ADMIN_USERNAME and ADMIN_PASSWORD
+# 3. Set ENVIRONMENT=production for live deployment
+# 4. Update ALLOWED_ORIGINS with your actual domains
+# 5. Set DEBUG=false in production
+# 6. Use HTTPS in production
+# 7. Regularly backup your database
+# 8. Keep dependencies updated
+# ======================================== 
